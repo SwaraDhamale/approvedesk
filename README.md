@@ -216,6 +216,6 @@ See [CODE0_USAGE.md](CODE0_USAGE.md) for the detailed log template.
 | # | Development Task | How Code0 Helped | What I Independently Verified | Outcome |
 | --- | --- | --- | --- | --- |
 | 1 | *Implementing the approval request submission feature* | *Codeo suggested the API structure and helped write the backend code.* | *I tested the submission form and checked whether the request was correctly saved in MongoDB.* | *Successfully implemented the approval request submission feature.* |
-| 2 | *[Replace with real Code0 task, e.g. adding CSV export or extra filter/validation]* | *[How Code0 assisted]* | *[What you tested/checked yourself]* | *[Final result]* |
-| 3 | *[Replace with real Code0 task, e.g. writing additional unit/API tests]* | *[How Code0 assisted]* | *[What you tested/checked yourself]* | *[Final result]* |
-| 4 | *[Optional 4th task, e.g. debugging UI edge case / refactoring helper]* | *[How Code0 assisted]* | *[What you tested/checked yourself]* | *[Final result]* |
+| 2 | *: Creating the login and registration functionality.* | *: Suggested authentication logic and helped with API implementation.* | *Tested login with valid and invalid credentials.* | *Login and registration functionality working correctly.* |
+| 3 | *Creating the approval request dashboard.* | *Suggested React components and helped structure the dashboard* | *Checked whether approval requests were displayed correctly.* | *- Dashboard successfully displayed approval requests.* |
+| 4 | *Testing backend API routes.* | *Helped identify potential errors and suggested fixes* | *Tested API responses using Postman.* | *API routes tested and working as expected.* |
