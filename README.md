@@ -179,7 +179,6 @@ Open **http://localhost:5173** in your browser.
 ### Manager Dashboard (`Swarlaxmi Dhamale`)
 ![ApproveDesk Manager Dashboard](docs/screenshots/dashboard.png)
 
-*(You can add additional screenshots here — e.g. `login.png`, `review-drawer.png`, `submit-request.png`, and `history.png` — after capturing them from your browser.)*
 
 ---
 
